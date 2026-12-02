@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo do Humor</title>
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content:left;
+            align-items: center;
+            margin-top: 20px;
+            gap: 10px;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            font-size: 30px;
+        }
+
+        p {
+            margin-top: 10px;
+            font-size: 20px;
+        }
+
+        #card {
+            width: 500px;
+            text-align: center;  
+            padding: 20px;
+            border: 2px solid #d9d5d5;
+            border-radius: 15px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+        }
+
+        #padrao {
+            font-size: 100px;
+        }
+
+        #sem_reacao, #feliz, #triste, #raiva {
+            padding: 10px 20px;
+            font-size: 18px;
+            border: 2px solid #d9d5d5;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        #botoes {
+            display: flex;
+            gap: 10px;
+        }
+
+        #botoes button:hover {
+            background-color: #56afcd;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="card">
+        <h1>Qual é o seu humor de hoje?</h1>
+        <p>Escolha uma das opções abaixo:</p>
+    </div>
+
+    <div id="padrao">😐</div>
+
+    <div id="botoes">
+        <button id="sem_reacao">Sem reação</button>
+        <button id="feliz">Feliz</button>
+        <button id="triste">Triste</button>
+        <button id="raiva">Raiva</button>
+    </div>
+
+<script>
+    
+    const padrao = document.getElementById('padrao');
+    const semreacao = document.getElementById('sem_reacao');
+    const feliz = document.getElementById('feliz');
+    const triste = document.getElementById('triste');
+    const raiva = document.getElementById('raiva');
+
+    semreacao.addEventListener('click', () => {
+        padrao.textContent = "😐";
+    });
+
+    feliz.addEventListener('click', () => {
+        padrao.textContent = "😄";
+    });
+
+    triste.addEventListener('click', () => {
+        padrao.textContent = "😢";
+    });
+
+    raiva.addEventListener('click', () => {
+        padrao.textContent = "😡";
+    });
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
